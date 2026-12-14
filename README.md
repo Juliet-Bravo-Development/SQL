@@ -1,1 +1,1 @@
-https://packagist.org/packages/masterpuffin/sql
+https://packagist.org/packages/jbd/sql
